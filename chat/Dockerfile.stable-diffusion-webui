@@ -1,6 +1,11 @@
 FROM python:3.10.6-bullseye
 
 #COPY sources.list /etc/apt/sources.list
+RUN rm /etc/apt/sources.list
+RUN echo "deb https://archive.debian.org/debian/ bullseye main non-free non-free-firmware contrib" >> /etc/apt/sources.list
+RUN echo "deb https://sectiry.debian.org/debian/ bullseye-security main non-free non-free-firmware contrib" >> /etc/apt/sources.list
+RUN echo "deb https://archive.debian.org/debian/ bullseye-updates main non-free non-free-firmware contrib" >> /etc/apt/sources.list
+
 RUN apt-get update && apt-get -y upgrade
 RUN apt-get -y install git python3-venv libgl1 libglib2.0-0
 

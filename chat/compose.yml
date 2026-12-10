@@ -73,6 +73,8 @@ services:
       - ./models/Stable-diffusion/:/home/stable-diffusion-webui/stable-diffusion-webui/models/Stable-diffusion/
       - ./stable-diffusion-webui-repositories/:/home/stable-diffusion-webui/stable-diffusion-webui/repositories/
       - ./stable-diffusion-webui-outputs/:/home/stable-diffusion-webui/stable-diffusion-webui/outputs/
+    environment:
+      - TZ=${TZ}
     deploy:
       resources:
         reservations:

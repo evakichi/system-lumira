@@ -1,4 +1,5 @@
 # add for system-lumira
+conf
 cache
 certs
 chroma-data
@@ -9,7 +10,7 @@ webui-user.sh
 models
 ollama-model
 stable-diffusion-webui-repositories
-
+stable-diffusion-webui-outputs
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
